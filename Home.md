@@ -1,1 +1,10 @@
-Welcome to the ThemeTool wiki!
+# Welcome to the ThemeTool wiki!
+
+This project is AddIn for SharpDevelop version 4.1 or 4.2.
+It allow you to change default style of visual elements from AvalonDock library.
+
+You can download .sdaddin file from download section and install it via SharpDevelop's AddIn manager (Tools > AddIn Manager).
+After restarting You can use Menu Tools > Theme Tool > ... to change AvalonDock themes and colors.
+
+Exploration: SharpDevelop used AvalonDock library to make it's GUI dockable and tabbed. Most part of SharpDevelop's main window is created from AvalonDock library. So changing AvalonDock visual style fluent to most visual elements of main window.
+
