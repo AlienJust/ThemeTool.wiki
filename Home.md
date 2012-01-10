@@ -1,4 +1,4 @@
-**This project is AddIn for SharpDevelop version 4.1 or 4.2.**
+**This project is AddIn for SharpDevelop version 4.1 or 4.2 (and 4.3 alpha).**
 
 It allows you to change default style of visual elements from AvalonDock library.
 
