@@ -12,3 +12,5 @@ _**Explanation:** SharpDevelop uses AvalonDock library to make it's GUI dockable
 
 ***
 ![SharpDevelop with ThemeTool](http://tau.rghost.ru/36785302.image)
+
+Recomended download link: [ThemeTool_4.2.1.zip](https://github.com/downloads/AlienJust/ThemeTool/ThemeTool_4.2.1.zip)
