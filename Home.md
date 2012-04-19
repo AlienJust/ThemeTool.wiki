@@ -9,3 +9,6 @@ _**Explanation:** SharpDevelop uses AvalonDock library to make it's GUI dockable
 
 ***
 [ThemeTool thread at ICSharp forum](http://community.sharpdevelop.net/forums/t/13730.aspx)
+
+***
+![SharpDevelop with ThemeTool](http://tau.rghost.ru/36785302.image)
