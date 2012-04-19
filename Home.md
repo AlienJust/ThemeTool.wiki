@@ -7,3 +7,5 @@ After restarting You can use Menu Tools > Theme Tool > ... to change AvalonDock 
 
 _**Explanation:** SharpDevelop uses AvalonDock library to make it's GUI dockable and tabbed. Most part of SharpDevelop's main window is created from AvalonDock library. So changing AvalonDock visual style fluent to most visual elements of main window._
 
+***
+[ThemeTool thread at ICSharp forum](http://community.sharpdevelop.net/forums/t/13730.aspx)
